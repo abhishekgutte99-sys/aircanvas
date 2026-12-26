@@ -1,0 +1,6 @@
+{
+  "name": "AirCanvas",
+  "description": "Real-time air drawing and spatial sketching powered by webcam hand-gesture tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
